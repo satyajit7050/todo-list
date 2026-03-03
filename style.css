@@ -7,7 +7,7 @@ font-family:Segoe UI;
 
 body{
 height:100vh;
-background: url("images.jpg") no-repeat center center/cover;
+background: url("images.webp") no-repeat center center/cover;
 display: flex;
 justify-content:center;
 align-items:center;
